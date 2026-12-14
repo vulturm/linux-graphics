@@ -8,9 +8,9 @@
 %define version_string 27.0.0
 %global version_major %(ver=%{version_string}; echo ${ver%.*.*})
 
-%define commit a3211a315ef1255e1151dcabfeffd364ffce715c
+%define commit 5b2fa8e69af3ea7ef93fe7c33eebec87710c2cbf
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global commit_date 20261214.20
+%global commit_date 20261215.00
 %global gitrel .%{commit_date}.%{shortcommit}
 
 %global hw_video_codecs_free vc1dec,av1dec,av1enc,vp9dec
